@@ -1,0 +1,64 @@
+{
+  "clients": [
+    {
+      "IDclient": 1,
+      "Nom": "Ahmed Benali",
+      "Email": "ahmed.benali@email.com",
+      "Ville": "Casablanca"
+    },
+    {
+      "IDclient": 2,
+      "Nom": "Fatima Zahra",
+      "Email": "fatima.zahra@email.com",
+      "Ville": "Rabat"
+    },
+    {
+      "IDclient": 3,
+      "Nom": "Mohammed Alami",
+      "Email": "mohammed.alami@email.com",
+      "Ville": "Marrakech"
+    },
+    {
+      "IDclient": 4,
+      "Nom": "Salma Idrissi",
+      "Email": "salma.idrissi@email.com",
+      "Ville": "Fès"
+    },
+    {
+      "IDclient": 5,
+      "Nom": "Youssef Tahiri",
+      "Email": "youssef.tahiri@email.com",
+      "Ville": "Tanger"
+    },
+    {
+      "IDclient": 6,
+      "Nom": "Amina Benjelloun",
+      "Email": "amina.benjelloun@email.com",
+      "Ville": "Agadir"
+    },
+    {
+      "IDclient": 7,
+      "Nom": "Amine Benjelloun",
+      "Email": "amine.benjelloun@email.com",
+      "Ville": "Agadir"
+    },
+    {
+      "IDclient": 8,
+      "Nom": "Rim Messari",
+      "Email": "rim.messari@email.com",
+      "Ville": "Casablanca"
+    },
+    {
+      "IDclient": 9,
+      "Nom": "Mohamed Manour",
+      "Email": "mohamed.manour@email.com",
+      "Ville": "Beni Mellal"
+    },
+    {
+      "IDclient": 10,
+      "Nom": "Hiba Benaboud",
+      "Email": "Hiba.benaboud@email.com",
+      "Ville": "Casablanca"
+    }
+  ]
+}
